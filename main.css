@@ -1,0 +1,97 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body > header {
+    background-color: #2f3640;
+    padding: 16px 0;
+    color: #f5f6fa;
+}
+
+header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header li {
+    display: inline;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    margin-left: 16px;
+}
+
+header li a {
+    color: #f5f6fa;
+    text-decoration: none;
+}
+
+.container {
+    width: 1366px;
+    margin: 0 auto;
+}
+
+section {
+    padding: 16px 0;
+}
+
+section h2 {
+    margin-bottom: 16px;
+    font-size: 24px;
+}
+
+.articles {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.articles article img {
+    height: 180px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.articles article {
+    width: 30%;
+    margin-bottom: 16px;
+}
+
+article header {
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+article h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+article a {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 8px;
+    background-color: #192a56;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Cores de cada seção */
+#sports {
+    background-color: #BFD7EA;
+}
+
+#economy {
+    background-color: #91AEC1;
+}
+
+#entertainment {
+    background-color: #719DB3;
+}
+
+#technology {
+    background-color:#4A8196;
+}
