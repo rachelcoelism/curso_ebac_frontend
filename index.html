@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pintores Clássicos — Comparador &amp; Inscrição</title>
+    <link rel="stylesheet" href="./main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Pintores Clássicos</h1>
+            <nav>
+                <ul>
+                    <li><a href="#comparador">Comparador (A e B)</a></li>
+                    <li><a href="#formulario-completo">Formulário Completo</a></li>
+                    <li><a href="#sair" class="btn-sair">Sair sem se inscrever</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="comparador" class="secao-destaque">
+            <div class="container grid-principal">
+                <div class="coluna-texto">
+                    <span class="etiqueta">EXERCÍCIO MÓDULO 7</span>
+                    <h2>Protocolo de Segurança</h2>
+                    <p class="descricao">
+                        Para garantir a segurança do nosso formulário, precisamos confirmar que você não é um robô. Por gentileza, preencha os dois campos numéricos abaixo.
+                        O formulário será considerado válido somente se o <strong> número B for maior que o número A. </strong>
+                    </p>
+
+                    <form id="form-validacao" class="formulario">
+                        <div class="campo">
+                            <label for="campo-a">Campo A (valor inicial)</label>
+                            <input type="number" id="campo-a" name="campoA" placeholder="Ex.: 10" required />
+                        </div>
+
+                        <div class="campo">
+                            <label for="campo-b">Campo B (deve ser maior que A)</label>
+                            <input type="number" id="campo-b" name="campoB" placeholder="Ex.: 25" required />
+                        </div>
+
+                        <button type="submit" id="btn-validar">Validar Valores</button>
+                    </form>
+
+                    <div id="mensagem-resultado" class="mensagem" aria-live="polite"></div>
+                </div>
+
+                <div class="coluna-imagem">
+                    <figure class="moldura-obra">
+                        <img src="./imagem/arte.jpg" alt="Pintura clássica de um homem expressando choque e surpresa" />
+                        <figcaption>Minha reação ao ver você não responder ao formulário! </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section id="formulario-completo" class="secao-secundaria">
+            <div class="container">
+                <div class="cabecalho-secao">
+                    <h2>Formulário Completo do Acervo</h2>
+                    <p>Se quiser, preencha seus dados para receber novidades e conhecer ainda mais o mundo das artes! Mas, se você não é um amante das artes como nós, fique à vontade para sair sem se inscrever.</p>
+                </div>
+
+                <form id="form-completo" class="formulario-grid">
+                    <div class="campo">
+                        <label for="nome-completo">Nome completo</label>
+                        <input type="text" id="nome-completo" name="nomeCompleto" placeholder="Digite seu nome completo" />
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" />
+                    </div>
+
+                    <div class="campo">
+                        <label for="telefone">Telefone</label>
+                        <input type="tel" id="telefone" name="telefone" placeholder="(31) 99999-9999" />
+                    </div>
+
+                    <div class="campo">
+                        <label for="tema-favorito">Tema favorito de Martin Johnson Heade</label>
+                        <select id="tema-favorito" name="temaFavorito">
+                            <option value="">Selecione um tema</option>
+                            <option value="pantanos">Paisagens de pântanos salgados</option>
+                            <option value="marinhas">Marinhas</option>
+                            <option value="beija-flores-orquideas">Beija-flores e orquídeas</option>
+                            <option value="lotus-natureza-morta">Flores de lótus e naturezas-mortas</option>
+                        </select>
+                    </div>
+
+                    <div class="campo campo-cheio">
+                        <label for="observacoes">Observações ou mensagem</label>
+                        <textarea id="observacoes" name="observacoes" rows="4" placeholder="Escreva aqui o que achou da galeria..."></textarea>
+                    </div>
+
+                    <div class="campo campo-cheio">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="newsletter" name="newsletter" />
+                            Desejo receber novidades por e-mail
+                        </label>
+                    </div>
+
+                    <div class="acoes-form campo-cheio">
+                        <button type="submit">Enviar inscrição</button>
+                        <a href="#sair" class="link-sair">Indo embora sem se inscrever</a>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container rodape-conteudo">
+            <p>&copy; 2026 Pintores Clássicos — Exercício Módulo 7</p>
+            <a href="#sair" class="rodape-sair">Sair sem se inscrever</a>
+        </div>
+    </footer>
+
+    <script src="./main.js"></script>
+</body>
+</html>
