@@ -1,0 +1,379 @@
+:root {
+    --ambar-forte: #FF6A00;
+    --mogno-nobre: #5C2C1D;
+    --mogno-escuro: #3A1A10;
+    --preto-obsidiana: #0A0908;
+    --carvao-card: #161311;
+    --marfim-luxo: #F6F1EA;
+    --champanhe-suave: #E8DEC8;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: "Kumbh Sans", sans-serif;
+    font-variation-settings: "YOPQ" 300;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    background-color: var(--preto-obsidiana);
+    color: var(--marfim-luxo);
+    font-weight: 400;
+}
+
+/* Cabeçalho */
+.site-header {
+    background-color: var(--preto-obsidiana);
+    border-bottom: 1px solid rgba(255, 106, 0, 0.32);
+}
+
+.brand-logo {
+    color: var(--marfim-luxo);
+    font-size: 1.45rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.brand-logo:hover {
+    color: var(--ambar-forte);
+}
+
+.marca-icone {
+    color: var(--ambar-forte);
+}
+
+.toggler-claro {
+    border-color: rgba(246, 241, 234, 0.4);
+}
+
+.toggler-claro .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+.nav-pills .nav-link {
+    color: var(--marfim-luxo);
+    font-weight: 500;
+    border-radius: 999px;
+    padding: 0.45rem 1rem;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-pills .nav-link:hover {
+    color: var(--ambar-forte);
+    background-color: rgba(255, 106, 0, 0.14);
+}
+
+.nav-pills .nav-link.active,
+.nav-pills .show > .nav-link {
+    background-color: var(--ambar-forte);
+    color: var(--preto-obsidiana);
+    font-weight: 700;
+}
+
+/* Botões */
+.btn-primario {
+    background-color: var(--ambar-forte);
+    border: 1px solid var(--ambar-forte);
+    color: var(--preto-obsidiana);
+    font-weight: 700;
+}
+
+.btn-primario:hover {
+    background-color: var(--mogno-nobre);
+    border-color: var(--mogno-nobre);
+    color: var(--marfim-luxo);
+}
+
+.btn-secundario {
+    background-color: transparent;
+    border: 1.5px solid var(--mogno-nobre);
+    color: var(--mogno-nobre);
+    font-weight: 700;
+}
+
+.btn-secundario:hover {
+    background-color: var(--mogno-nobre);
+    color: var(--marfim-luxo);
+}
+
+.btn-reserva {
+    background-color: var(--mogno-nobre);
+    border: 1px solid rgba(255, 106, 0, 0.55);
+    color: var(--marfim-luxo);
+    font-weight: 600;
+}
+
+.btn-reserva:hover {
+    background-color: var(--ambar-forte);
+    color: var(--preto-obsidiana);
+}
+
+.btn-destaque {
+    background-color: var(--ambar-forte);
+    border: 1px solid var(--ambar-forte);
+    color: var(--preto-obsidiana);
+    font-weight: 700;
+}
+
+.btn-destaque:hover {
+    background-color: var(--marfim-luxo);
+    border-color: var(--marfim-luxo);
+    color: var(--preto-obsidiana);
+}
+
+.btn-card {
+    background-color: var(--ambar-forte);
+    color: var(--preto-obsidiana);
+    font-weight: 700;
+    font-size: 0.875rem;
+}
+
+.btn-card:hover {
+    background-color: var(--marfim-luxo);
+    color: var(--preto-obsidiana);
+}
+
+/* Carrossel com texto centralizado */
+.carousel-item {
+    position: relative;
+}
+
+.slide-img {
+    height: 78vh;
+    min-height: 440px;
+    max-height: 700px;
+    object-fit: cover;
+    filter: brightness(0.46);
+}
+
+.hero-legenda {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    right: auto;
+    bottom: auto;
+    transform: translate(-50%, -50%);
+    width: min(90%, 760px);
+    padding: 0;
+}
+
+.hero-selo {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    color: var(--ambar-forte);
+    background-color: rgba(10, 9, 8, 0.78);
+    padding: 0.35rem 0.9rem;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 106, 0, 0.5);
+}
+
+/* Seções e cores da paleta */
+.secao-marfim {
+    background-color: var(--marfim-luxo);
+    color: var(--preto-obsidiana);
+}
+
+.secao-mogno {
+    background-color: var(--mogno-nobre);
+    color: var(--marfim-luxo);
+}
+
+.secao-preta {
+    background-color: var(--preto-obsidiana);
+    color: var(--marfim-luxo);
+    border-top: 1px solid rgba(255, 106, 0, 0.25);
+    border-bottom: 1px solid rgba(255, 106, 0, 0.25);
+}
+
+.section-title {
+    font-size: clamp(1.75rem, 3vw, 2.4rem);
+    font-weight: 700;
+    color: var(--preto-obsidiana);
+}
+
+.titulo-claro {
+    color: var(--marfim-luxo);
+}
+
+.text-colored {
+    color: var(--mogno-nobre);
+}
+
+.destaque-laranja {
+    color: var(--ambar-forte);
+}
+
+.subtitulo-secao {
+    max-width: 620px;
+    color: var(--mogno-escuro);
+}
+
+.subtitulo-claro {
+    color: var(--champanhe-suave);
+}
+
+.foto-sobre {
+    height: 360px;
+    object-fit: cover;
+    box-shadow: 0 16px 34px rgba(10, 9, 8, 0.22);
+}
+
+/* Cards de Ocasiões */
+.card-mogno {
+    background-color: var(--preto-obsidiana);
+    color: var(--marfim-luxo);
+    border: 1px solid rgba(255, 106, 0, 0.32);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 12px 26px rgba(10, 9, 8, 0.35);
+}
+
+.foto-card {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Cards do Cardápio (fundo preto + altura padronizada) */
+.card-menu-escuro {
+    background-color: var(--carvao-card);
+    color: var(--marfim-luxo);
+    border: 1px solid rgba(255, 106, 0, 0.28);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+    display: flex;
+    flex-direction: column;
+}
+
+.foto-item {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+    flex-shrink: 0;
+}
+
+.card-menu-escuro .card-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.card-menu-escuro .card-body p {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Abas do cardápio no fundo preto */
+.nav-cardapio .nav-link {
+    color: var(--marfim-luxo);
+    background-color: var(--carvao-card);
+    border: 1px solid rgba(255, 106, 0, 0.28);
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.nav-cardapio .nav-link:hover {
+    color: var(--ambar-forte);
+    background-color: rgba(92, 44, 29, 0.55);
+}
+
+.nav-cardapio .nav-link.active {
+    background-color: var(--ambar-forte);
+    border-color: var(--ambar-forte);
+    color: var(--preto-obsidiana);
+    font-weight: 700;
+}
+
+/* Formulário, contato e modal */
+.caixa-formulario,
+.caixa-info {
+    background-color: #FFFFFF;
+    color: var(--preto-obsidiana);
+    border: 1px solid rgba(92, 44, 29, 0.28);
+    box-shadow: 0 10px 24px rgba(10, 9, 8, 0.08);
+}
+
+.form-control,
+.form-select {
+    border-color: rgba(92, 44, 29, 0.35);
+    background-color: var(--marfim-luxo);
+    color: var(--preto-obsidiana);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--ambar-forte);
+    box-shadow: 0 0 0 0.2rem rgba(255, 106, 0, 0.25);
+}
+
+.alert-sucesso {
+    background-color: #fff2e6;
+    border-color: var(--ambar-forte);
+    color: var(--mogno-escuro);
+    font-weight: 500;
+}
+
+.social-links {
+    list-style: none;
+}
+
+.social-links a {
+    font-size: 1.5rem;
+    color: var(--mogno-nobre);
+    transition: color 0.2s ease, transform 0.2s ease;
+    display: inline-block;
+}
+
+.social-links a:hover {
+    color: var(--ambar-forte);
+    transform: translateY(-2px);
+}
+
+.modal-luxo {
+    background-color: var(--preto-obsidiana);
+    color: var(--marfim-luxo);
+    border: 1px solid rgba(255, 106, 0, 0.4);
+}
+
+.modal-luxo .modal-header {
+    border-bottom-color: rgba(246, 241, 234, 0.14);
+}
+
+.site-footer {
+    background-color: var(--preto-obsidiana);
+    color: var(--marfim-luxo);
+    border-top: 1px solid rgba(255, 106, 0, 0.3);
+}
+
+/* Responsividade */
+@media (max-width: 767px) {
+    .slide-img {
+        height: 380px;
+        min-height: 340px;
+    }
+
+    .hero-legenda {
+        width: min(86%, 540px);
+    }
+
+    .hero-legenda p.lead {
+        display: none;
+    }
+
+    .foto-sobre {
+        height: 240px;
+    }
+
+    .foto-item {
+        height: 220px;
+    }
+}
