@@ -1,120 +1,233 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pintores Clássicos - Martin Johnson Heade</title>
-    <link rel="stylesheet" href="./main.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <title>Galeria Clássica — Exercício Módulo 13 (Bootstrap)</title>
+
+    <!-- Bootstrap 5 CSS via CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+
+    <style>
+        body {
+            background-color: #f4efe6;
+            color: #2e2219;
+        }
+
+        .navbar-custom {
+            background-color: #3b2f26;
+        }
+
+        .carousel-item img {
+            height: 420px;
+            object-fit: cover;
+        }
+
+        .card-img-top {
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .card {
+            background-color: #fbf8f2;
+            border-color: #d8cbb8;
+        }
+
+        .btn-galeria {
+            background-color: #4a6b53;
+            border-color: #4a6b53;
+            color: #ffffff;
+        }
+
+        .btn-galeria:hover {
+            background-color: #3a5541;
+            border-color: #3a5541;
+            color: #ffffff;
+        }
+
+        footer {
+            background-color: #3b2f26;
+            color: #f7f3eb;
+        }
+
+        @media (max-width: 767.98px) {
+            .carousel-item img {
+                height: 240px;
+            }
+        }
+    </style>
 </head>
 <body>
+    <!-- Cabeçalho -->
     <header>
-        <div class="container">
-            <h1>Pintores Clássicos</h1>
-            <nav>
-                <ul>
-                    <li>
-                        <a href="#featured">O Artista</a>
-                    </li>
-                    <li>
-                        <a href="#about">Obras &amp; Estilo</a>
-                    </li>
-                    <li>
-                        <a href="#contact">Contato</a>
-                    </li>
-                </ul>
-            </nav>
-        </div>
-    </header>
-
-    <section id="featured" class="editorial-hero">
-        <div class="container">
-            <div class="editorial-left">
-                <span class="kicker">LUMINISMO AMERICANO • SÉCULO XIX</span>
-                <p class="intro-text">
-                    Um pintor americano conhecido por suas paisagens de pântanos salgados, marinhas e representações de beija-flores, frequentemente retratados com orquídeas, além de flores de lótus e outras naturezas-mortas.
-                </p>
-                <h2>MARTIN JOHNSON HEADE</h2>
-                <span class="subtitle">1819 — 1904 • PAISAGENS E NATUREZA-MORTA</span>
-                <div class="secondary-art">
-                    <img src="./images/arte.jpg" alt="Paisagem de pântano salgado ao pôr do sol por Martin Johnson Heade" />
-                    <span class="caption">Pântano Salgado ao Entardecer</span>
-                </div>
-            </div>
-            <div class="editorial-right">
-                <img src="./images/pintura.jpg" alt="Orquídeas e Beija-flor na floresta tropical por Martin Johnson Heade" />
-                <span class="caption">Orquídeas Cattleya e Beija-flor</span>
-            </div>
-        </div>
-    </section>
-
-    <section id="about" class="about-section">
-        <div class="container">
-            <div>
-                <h2>Luz, Atmosfera e Botânica</h2>
-                <p>
-                    Martin Johnson Heade ocupou um lugar singular na pintura norte-americana do século XIX, transitando com maestria entre a vastidão silenciosa dos pântanos costeiros da Nova Inglaterra e a exuberância tropical da América do Sul.
-                </p>
-                <p>
-                    Suas viagens ao Brasil e aos trópicos inspiraram a célebre série <em>Gems of Brazil</em>, unindo rigor botânico e sensibilidade poética ao retratar orquídeas e beija-flores em seu habitat natural.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact">
-        <div class="container">
-            <h2>Contato &amp; Acervo</h2>
-            <div class="contact-methods">
-                <div>
-                    <h3>Envie uma mensagem</h3>
-                    <form>
-                        <input type="text" placeholder="Seu nome" required />
-                        <input type="email" placeholder="Seu e-mail" required />
-                        <input type="tel" placeholder="Seu telefone (opcional)" />
-                        <textarea placeholder="Qual obra ou exposição você gostaria de saber mais?" required></textarea>
-                        <button type="submit">Enviar</button>
-                    </form>
-                </div>
-                <div>
-                    <h3>Nos acompanhe</h3>
-                    <ul class="social-links">
-                        <li>
-                            <a href="#" title="Siga-nos no Instagram">
-                                <img src="./images/instagram.png" alt="Logo do Instagram" />
-                            </a>
+        <nav class="navbar navbar-expand-lg navbar-dark navbar-custom">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#">Galeria Clássica</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Alternar navegação">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="menuPrincipal">
+                    <ul class="navbar-nav gap-2">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#destaques">Destaques</a>
                         </li>
-                        <li>
-                            <a href="#" title="Siga-nos no Facebook">
-                                <img src="./images/facebook.png" alt="Logo do Facebook" />
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#" title="Visite nosso canal no Youtube">
-                                <img src="./images/youtube.png" alt="Logo do Youtube" />
-                            </a>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#catalogo">Catálogo</a>
                         </li>
                     </ul>
                 </div>
-                <div>
-                    <h3>Visite a galeria</h3>
-                    <p>
-                        Rua das Artes nº 1819, Centro Histórico - Belo Horizonte - MG
-                    </p>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 1. Carousel de imagens -->
+        <section id="destaques" class="py-4">
+            <div class="container">
+                <div id="carouselObras" class="carousel slide rounded overflow-hidden shadow-sm" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselObras" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselObras" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselObras" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    </div>
+
+                    <div class="carousel-inner">
+                        <div class="carousel-item active" data-bs-interval="3000">
+                            <img src="./imagens/foto01.jpg" class="d-block w-100" alt="Obra clássica 01">
+                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                                <h5>Coleção Clássica — Seleção 01</h5>
+                                <p>Luz, composição e detalhes atemporais.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item" data-bs-interval="3000">
+                            <img src="./imagens/foto02.jpg" class="d-block w-100" alt="Obra clássica 02">
+                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                                <h5>Coleção Clássica — Seleção 02</h5>
+                                <p>Impressões em alta definição para compor ambientes.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item" data-bs-interval="3000">
+                            <img src="./imagens/foto03.jpg" class="d-block w-100" alt="Obra clássica 03">
+                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                                <h5>Coleção Clássica — Seleção 03</h5>
+                                <p>Curadoria inspirada na pintura clássica.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselObras" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Anterior</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselObras" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Próximo</span>
+                    </button>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <footer>
+        <!-- 2. Grid responsivo (3 desktop, 2 tablet, 1 mobile) com Cards -->
+        <section id="catalogo" class="py-4">
+            <div class="container">
+                <h2 class="mb-4 fw-bold border-bottom pb-2">Obras em Destaque</h2>
+
+                <div class="row g-4">
+                    <!-- Item 1 -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="./imagens/foto01.jpg" class="card-img-top" alt="Obra 01">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5 fw-bold">Paisagem Clássica I</h3>
+                                <p class="card-text flex-grow-1">
+                                    Estudo de atmosfera e luz natural com acabamento refinado.
+                                </p>
+                                <a href="#" class="btn btn-galeria">Ver detalhes</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="./imagens/foto02.jpg" class="card-img-top" alt="Obra 02">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5 fw-bold">Horizonte Sereno</h3>
+                                <p class="card-text flex-grow-1">
+                                    Composição equilibrada ideal para salas, escritórios e estúdios.
+                                </p>
+                                <a href="#" class="btn btn-galeria">Ver detalhes</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="./imagens/foto03.jpg" class="card-img-top" alt="Obra 03">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5 fw-bold">Luz sobre o Vale</h3>
+                                <p class="card-text flex-grow-1">
+                                    Tonalidades quentes e riqueza de textura em cada detalhe.
+                                </p>
+                                <a href="#" class="btn btn-galeria">Ver detalhes</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="./imagens/foto04.jpg" class="card-img-top" alt="Obra 04">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5 fw-bold">Tarde no Acervo</h3>
+                                <p class="card-text flex-grow-1">
+                                    Clássico atemporal com profundidade de campo e contraste suave.
+                                </p>
+                                <a href="#" class="btn btn-galeria">Ver detalhes</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 5 -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="./imagens/foto05.jpg" class="card-img-top" alt="Obra 05">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5 fw-bold">Memória da Tela</h3>
+                                <p class="card-text flex-grow-1">
+                                    Peça selecionada do acervo com fidelidade cromática.
+                                </p>
+                                <a href="#" class="btn btn-galeria">Ver detalhes</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 6 -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="./imagens/foto06.jpg" class="card-img-top" alt="Obra 06">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5 fw-bold">Brisa &amp; Perspectiva</h3>
+                                <p class="card-text flex-grow-1">
+                                    Composição clássica pensada para dar destaque à parede.
+                                </p>
+                                <a href="#" class="btn btn-galeria">Ver detalhes</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-3 mt-4 text-center">
         <div class="container">
-            <p>
-                &copy; Pintores Clássicos — Acervo Martin Johnson Heade • Todos os direitos reservados - 2026
-            </p>
+            <p class="small mb-0">&copy; 2026 Galeria Clássica — Exercício Módulo 13 (Bootstrap)</p>
         </div>
     </footer>
+
+    <!-- Bootstrap 5 JS Bundle via CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
 </body>
 </html>
