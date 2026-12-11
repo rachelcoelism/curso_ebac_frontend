@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Por trás do azul — Projeto Fotográfico &amp; BEM</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="cabecalho__container">
+            <a href="#topo" class="cabecalho__marca">POR TRÁS DO AZUL</a>
+            <nav class="cabecalho__nav" aria-label="Navegação principal">
+                <ul class="cabecalho__lista">
+                    <li class="cabecalho__item">
+                        <a href="#obras" class="cabecalho__link">Obras</a>
+                    </li>
+                    <li class="cabecalho__item">
+                        <a href="#conceito" class="cabecalho__link">Conceito</a>
+                    </li>
+                    <li class="cabecalho__item">
+                        <a href="#interesse" class="cabecalho__link">Saber mais</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="topo">
+        <section id="obras" class="produtos" aria-label="Obras fotográficas">
+            <div class="produto">
+                <img class="produto__imagem" src="./images/foto01.jpg" alt="Escultura digital azul em movimento fluido">
+                <h4 class="produto__nome">Prisma Cinético 01</h4>
+                <p class="produto__descricao">
+                    Estudo volumétrico em cobalto e luz refratada para espaços contemporâneos.
+                </p>
+            </div>
+
+            <div class="produto produto--destaque">
+                <img class="produto__imagem" src="./images/foto02.jpg" alt="Arquitetura futurista em vidro azul profundo">
+                <h4 class="produto__nome">Torre Neo-Matriz 02</h4>
+                <p class="produto__descricao">
+                    Edição em destaque com grade geométrica urbana e contraste noturno.
+                </p>
+            </div>
+
+            <div class="produto">
+                <img class="produto__imagem" src="./images/foto03.jpg" alt="Retrato artístico futurista em azul elétrico">
+                <h4 class="produto__nome">Eco Cromático 03</h4>
+                <p class="produto__descricao">
+                    Composição em dupla exposição com atmosfera cibernética e profundidade azul.
+                </p>
+            </div>
+        </section>
+
+        <section id="conceito" class="conceito" aria-labelledby="titulo-conceito">
+            <div class="conceito__container">
+                <span class="conceito__selo">INTUITO CONCEITUAL</span>
+                <h2 id="titulo-conceito" class="conceito__titulo">Por trás do azul</h2>
+                <p class="conceito__texto">
+                    O projeto fotográfico <strong>Por trás do azul</strong> investiga como uma única frequência cromática — o azul profundo e elétrico — atravessa diferentes superfícies da percepção contemporânea: do fluxo abstrato e líquido, passando pela rigidez geométrica das estruturas urbanas, até a sobreposição poética da figura humana.
+                </p>
+                <p class="conceito__texto">
+                    Em vez de tratar o azul apenas como cor de fundo ou efeito estético, a série o usa como lente conceitual para observar tensão, silêncio, escala e memória em um horizonte visual futurístico.
+                </p>
+            </div>
+        </section>
+
+        <section id="interesse" class="interesse" aria-labelledby="titulo-interesse">
+            <div class="interesse__container">
+                <h2 id="titulo-interesse" class="interesse__titulo">Quer saber mais sobre a série?</h2>
+                <p class="interesse__descricao">
+                    Deixe seus dados para receber informações sobre tiragens, exposições ou bastidores do projeto.
+                </p>
+
+                <form class="formulario" id="form-interesse">
+                    <div class="formulario__campo">
+                        <label class="formulario__rotulo" for="nome">Nome</label>
+                        <input class="formulario__controle" type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                    </div>
+
+                    <div class="formulario__campo">
+                        <label class="formulario__rotulo" for="email">E-mail</label>
+                        <input class="formulario__controle" type="email" id="email" name="email" placeholder="voce@exemplo.com" required>
+                    </div>
+
+                    <div class="formulario__campo">
+                        <label class="formulario__rotulo" for="obra">Obra de interesse</label>
+                        <select class="formulario__controle" id="obra" name="obra">
+                            <option value="Prisma Cinético 01">Prisma Cinético 01</option>
+                            <option value="Torre Neo-Matriz 02">Torre Neo-Matriz 02</option>
+                            <option value="Eco Cromático 03">Eco Cromático 03</option>
+                            <option value="Série completa">Série completa — Por trás do azul</option>
+                        </select>
+                    </div>
+
+                    <div class="formulario__campo formulario__campo--cheio">
+                        <label class="formulario__rotulo" for="mensagem">Mensagem</label>
+                        <textarea class="formulario__controle formulario__controle--textarea" id="mensagem" name="mensagem" rows="4" placeholder="Conte o que mais chamou sua atenção ou o que gostaria de saber..."></textarea>
+                    </div>
+
+                    <div class="formulario__acoes formulario__campo--cheio">
+                        <button type="submit" class="formulario__botao formulario__botao--primario">Enviar interesse</button>
+                        <p class="formulario__aviso" id="aviso-envio" aria-live="polite"></p>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const formInteresse = document.getElementById('form-interesse');
+        const avisoEnvio = document.getElementById('aviso-envio');
+
+        formInteresse.addEventListener('submit', function (event) {
+            event.preventDefault();
+            const nome = document.getElementById('nome').value.trim();
+            const obra = document.getElementById('obra').value;
+            avisoEnvio.textContent = `Interesse registrado para ${nome} (${obra}).`;
+            formInteresse.reset();
+        });
+    </script>
+</body>
+</html>
