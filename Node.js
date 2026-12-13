@@ -1,4 +1,4 @@
-// 1. Classe base (abstração)
+// 1. Classe de abstração
 class ObraDeArte {
   constructor(titulo, artista, ano) {
     if (new.target === ObraDeArte) {
@@ -39,7 +39,7 @@ class Fotografia extends ObraDeArte {
   }
 }
 
-// 3. Instâncias de objetos
+// 3. Instâncias de objetos (3 instâncias)
 const obra1 = new Pintura(
   "Orquídeas e Beija-flor",
   "Martin Johnson Heade",
